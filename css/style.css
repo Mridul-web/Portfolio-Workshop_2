@@ -1,0 +1,228 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+#video_background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    object-fit: cover;
+}
+
+#Heading {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    background-color: #333;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: none;          
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 10px;
+    display: block;
+}
+
+.nav-links li a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.nav-links.open {
+    display: flex;
+}
+
+
+#about {
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+#profile_picture {
+    width: 170px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid gray;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+#fullname {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+table {
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    background-color: white;
+    color: black;
+    border-collapse: collapse;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid gainsboro;
+}
+
+th {
+    background-color: lightgray;
+}
+
+#projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px 10%;
+}
+
+.project-card {
+    background-color: darkgray;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px black;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+
+#Contact_Details {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+ 
+form {
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto 40px auto;
+    background-color: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+}
+
+button[type="submit"] {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #555;
+}
+
+footer {
+    text-align: center;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+@media (min-width: 768px) {
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .menu-toggle {
+        display: none;     
+    }
+
+    .navbar {
+        width: 70%;
+    }
+}
+
+@media (min-width: 1024px) {
+    #projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #about {
+        font-size: 18px;
+    }
+
+    .navbar {
+        width: 60%;
+    }
+}

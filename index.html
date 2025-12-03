@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <link rel="icon" href="./images/favicon.jpg" type="image/jpg">
+</head>
+
+<body>
+
+    <video autoplay muted loop id="video_background">
+        <source src="./videos/background_video.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+
+    <header id="hero">
+        <h1 id="Heading">Portfolio</h1>
+
+        <nav class="navbar">
+
+            <span class="logo">My Profile</span>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#Education">Education</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <li><a href="#Queries">Queries</a></li>
+            </ul>
+
+            <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <figure>
+                <img id="profile_picture" src="./images/image2.jpeg" alt="Photo of Mridul Bhattarai">
+                <figcaption id="fullname">Mridul Bhattarai</figcaption>
+            </figure>
+
+            <p id="Bio">
+                My name is Mridul Bhattarai. I am a cybersecurity enthusiast studying at Herald College Kathmandu,
+                affiliated with the University of Wolverhampton.
+                I am passionate about Ethical Hacking and Network Analysis.
+            </p>
+        </section>
+
+        <section id="Education">
+            <h2>Education</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Grade</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>SEE</td>
+                        <td>A+</td>
+                        <td>2079</td>
+                    </tr>
+
+                    <tr>
+                        <td>10+2 SLC</td>
+                        <td>A+</td>
+                        <td>2081</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="Projects">
+            <h2>My Projects</h2>
+            <div id="projects-grid">
+
+                <div class="project-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlpJ3FuituS--CGhw2jOiKKqOzAijLO5WDCg&s"
+                        alt="Attendance System">
+                    <h3>Attendance System 201</h3>
+                    <p>Retina Scan Attendance (2079)</p>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAXOgGfD3UAjRSGLoR8AG-ARyYZw9F7nlS9Q&s"
+                        alt="Biomolecules Diffuser">
+                    <h3>Biomolecules Diffuser</h3>
+                    <p>Combines Hydrocarbons (2081)</p>
+                </div>
+
+                <div class="project-card">
+                    <img id="Web_portfolio" src="./images/Portfolio.jpeg" alt="Portfolio Website">
+                    <h3>Portfolio Website</h3>
+                    <p>Personal Info (2081)</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact Me</h2>
+
+            <div id="Contact_Details">
+                <address>
+                    Phone: 9812345678 <br>
+                    Tel: +012344298 <br>
+                    Email: <a href="mailto:mridul1244@gmail.com">mridul1244@gmail.com</a>
+                </address>
+            </div>
+        </section>
+
+        <section id="Queries">
+            <h2>For Queries</h2>
+
+            <form id="contact-form-id">
+                <label for="name">Name:</label>
+                <input id="name" name="name" type="text">
+
+                <label for="email">Email:</label>
+                <input id="email" name="email" type="email">
+
+                <label for="query">Your Queries:</label>
+                <textarea id="query" name="query" rows="4"></textarea>
+
+                <button type="submit">Submit</button>
+                <div id="form-message"></div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        November 2025
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
